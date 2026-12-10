@@ -1,0 +1,3 @@
+-- Write the warehouse tables here: dim_customer, dim_product, dim_date and fact_order_line.
+-- The README lists every column. buildWarehouse runs this file on every build, so use
+-- CREATE TABLE IF NOT EXISTS.
